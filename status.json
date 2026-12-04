@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03T22:21:47.324245+00:00",
- "error": null,
+ "updated_utc": "2026-12-04T00:06:56.462475+00:00",
+ "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=60)",
  "source": "ISO-NE",
  "input_hour_utc": "2026-12-03T21:00:00+00:00",
  "input_hour_boston": "2026-12-03T16:00:00-05:00",
