@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17T22:30:35.893817+00:00",
- "error": null,
+ "updated_utc": "2026-12-17T23:32:40.385889+00:00",
+ "error": "ISO-NE rejected the login \u2014 check ISO_NE_USER / ISO_NE_PASSWORD",
  "source": "ISO-NE",
  "input_hour_utc": "2026-12-17T21:00:00+00:00",
  "input_hour_boston": "2026-12-17T16:00:00-05:00",
